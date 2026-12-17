@@ -35,7 +35,8 @@
 - **本地 HTML 文件**：`build_target = todo/sample.html`
 - **在线网页**：`build_target = https://example.com/app`
 
-构建完成后，在 **Artifacts** 中下载 `apk-<应用名>-<版本>.zip`，解压即得 APK。或者直接在release下载最新apk文件。
+构建完成后，在 **Artifacts** 中下载 `apk-<应用名>-<版本>.zip`，解压即得 APK。
+或者直接在  **[release](https://github.com/lhj3432/WebToApk/releases)** 下载最新apk文件。
 
 
 ## 目录说明
