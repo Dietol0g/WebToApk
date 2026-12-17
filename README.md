@@ -42,8 +42,8 @@
 ## 目录说明
 
 ```
-.github/workflows/build-apk.yml   CI 工作流
-scripts/prepare-assets.sh         把 HTML/资源/图标搬运到 Android 工程，全部完成后发布到release
+.github/workflows/build-apk.yml   CI 工作流，构建并发布产出文件到release
+scripts/prepare-assets.sh         把 HTML/资源/图标搬运到 Android 工程
 android/                          WebView 壳工程（AGP 8.5 + JDK 17）
 todo/sample.html                        示例主页，可替换为自己的页面
 ```
