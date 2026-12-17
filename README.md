@@ -35,14 +35,14 @@
 - **本地 HTML 文件**：`build_target = todo/sample.html`
 - **在线网页**：`build_target = https://example.com/app`
 
-构建完成后，在 **Artifacts** 中下载 `apk-<应用名>-<版本>.zip`，解压即得 APK。
+构建完成后，在 **Artifacts** 中下载 `apk-<应用名>-<版本>.zip`，解压即得 APK。或者直接在release下载最新apk文件。
 
 
 ## 目录说明
 
 ```
 .github/workflows/build-apk.yml   CI 工作流
-scripts/prepare-assets.sh         把 HTML/资源/图标搬运到 Android 工程
+scripts/prepare-assets.sh         把 HTML/资源/图标搬运到 Android 工程，全部完成后发布到release
 android/                          WebView 壳工程（AGP 8.5 + JDK 17）
 todo/sample.html                        示例主页，可替换为自己的页面
 ```
